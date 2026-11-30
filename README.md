@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0389-find-the-difference) |
 | [0678-valid-parenthesis-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0678-valid-parenthesis-string) |
 | [0709-to-lower-case](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0771-jewels-and-stones) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Simulation
 |  |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0389-find-the-difference) |
+| [0771-jewels-and-stones](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0771-jewels-and-stones) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2032-two-out-of-three](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2032-two-out-of-three) |
 ## Binary Search
