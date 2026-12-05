@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2032-two-out-of-three](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2032-two-out-of-three) |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [3895-count-digit-appearances](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3895-count-digit-appearances) |
 ## String
 |  |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0678-valid-parenthesis-string) |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2078-two-furthest-houses-with-different-colors) |
 ## Bracket Sequences
 |  |
 | ------- |
