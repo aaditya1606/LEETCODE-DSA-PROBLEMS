@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Simulation
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0204-count-primes) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Number Theory
 |  |
 | ------- |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0678-valid-parenthesis-string) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2078-two-furthest-houses-with-different-colors) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 ## Bracket Sequences
 |  |
 | ------- |
