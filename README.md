@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2078-two-furthest-houses-with-different-colors](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3895-count-digit-appearances](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3895-count-digit-appearances) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
 | [0875-koko-eating-bananas](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0875-koko-eating-bananas) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0383-ransom-note) |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Matrix
 |  |
 | ------- |
