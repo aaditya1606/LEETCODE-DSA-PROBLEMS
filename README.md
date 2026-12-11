@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [3340-check-balanced-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3340-check-balanced-string) |
 ## Simulation
 |  |
 | ------- |
