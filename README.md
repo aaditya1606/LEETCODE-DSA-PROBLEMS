@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2235-add-two-integers) |
 | [2485-find-the-pivot-integer](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2485-find-the-pivot-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [3099-harshad-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3099-harshad-number) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3895-count-digit-appearances](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3895-count-digit-appearances) |
 ## Recursion
