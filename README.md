@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2078-two-furthest-houses-with-different-colors](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [2210-count-hills-and-valleys-in-an-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
