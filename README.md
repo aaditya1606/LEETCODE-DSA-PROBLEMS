@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2032-two-out-of-three](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2032-two-out-of-three) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1200-minimum-absolute-difference](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1200-minimum-absolute-difference) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2164-sort-even-and-odd-indices-independently) |
 ## Prefix Sum
 |  |
 | ------- |
