@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2255-count-prefixes-of-a-given-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2706-buy-two-chocolates](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2706-buy-two-chocolates) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3423-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3895-count-digit-appearances](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/3895-count-digit-appearances) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [2706-buy-two-chocolates](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2706-buy-two-chocolates) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2259-remove-digit-from-number-to-maximize-result) |
+| [2706-buy-two-chocolates](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/2706-buy-two-chocolates) |
 ## Bracket Sequences
 |  |
 | ------- |
