@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0724-find-pivot-index) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0344-reverse-string) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1768-merge-strings-alternately](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1768-merge-strings-alternately) |
 ## Hash Table
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0771-jewels-and-stones) |
@@ -157,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0875-koko-eating-bananas) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -172,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0389-find-the-difference) |
 | [1200-minimum-absolute-difference](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1200-minimum-absolute-difference) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1346-check-if-n-and-its-double-exist) |
