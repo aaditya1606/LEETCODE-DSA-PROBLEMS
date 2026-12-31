@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0724-find-pivot-index) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0875-koko-eating-bananas) |
 | [1200-minimum-absolute-difference](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1200-minimum-absolute-difference) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0875-koko-eating-bananas) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1539-kth-missing-positive-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/1539-kth-missing-positive-number) |
@@ -247,4 +249,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0069-sqrtx) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
