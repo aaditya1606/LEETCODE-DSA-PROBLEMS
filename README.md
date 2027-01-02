@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0204-count-primes](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0283-move-zeroes) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0069-sqrtx) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/aaditya1606/LEETCODE-DSA-PROBLEMS/tree/master/0704-binary-search) |
